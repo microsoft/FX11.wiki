@@ -2,6 +2,14 @@ Effects for Direct3D 11 (FX11) is a management runtime for authoring HLSL shader
 
 See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2012/10/24/effects-for-direct3d-11-update.aspx) for an overview.
 
+# Disclaimer
+
+Effects 11 is being provided as a porting aid for older code that makes use of the Effects 10 (FX10) API or Effects 9 (FX9) API in the deprecated D3DX9 library. See [MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/ff476141.aspx) for a list of differences compared to the Effects 10 (FX10) library.
+
+* The Effects 11 library is for use in *Win32 desktop applications*. FX11 requires the D3DCompiler API be available at runtime to provide shader reflection functionality, and this API is not deployable for Windows Store apps on Windows 8.0, Windows RT, or Windows phone 8.0.
+
+* The `fx_5_0` profile support in the HLSL compiler is deprecated, and does not fully support DirectX 11.1 HLSL features such as minimum precision types.  It is supported in the Windows 8.x SDK version of the HLSL compiler (FXC.EXE) and D3DCompile API (#46), is supported but generates a deprecation warning with D3DCompile API (#47), and *could be removed in a future update*.
+
 # CodePlex
 FX11 is hosted on [CodePlex](http://go.microsoft.com/fwlink/p/?LinkId=271568). See that website for documentation, issues tracking, and discussions.
 
