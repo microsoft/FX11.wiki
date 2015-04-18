@@ -1,6 +1,4 @@
 # For Use
-* Windows 8.x Win32 desktop apps
-* Windows Vista Service Pack 2 with KB971644
 * Windows desktop apps
 * Windows 7
 * Windows Vista Service Pack 2 with KB971644
