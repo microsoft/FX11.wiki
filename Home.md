@@ -4,6 +4,8 @@ See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2012/10/24/effects-f
 
 [[Effects 11]] library
 
+[[Resources]]
+
 # Disclaimer
 
 Effects 11 is being provided as a porting aid for older code that makes use of the Effects 10 (FX10) API or Effects 9 (FX9) API in the deprecated D3DX9 library. See [MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/ff476141.aspx) for a list of differences compared to the Effects 10 (FX10) library.
