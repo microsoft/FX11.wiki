@@ -53,7 +53,7 @@ The Effects 11 library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chu
 
 * When using the Windows 8.1 SDK and targeting only Windows 8.1, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
 
-* When using the Windows 8.x SDK and targeting Windows Vista or later, you can include the `D3DCompile_46` or `D3DCompile_47` DLL side-by-side with your application copying the file from the REDIST folder. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
+* When using the Windows 8.x SDK and targeting Windows Vista or later, you can include the `D3DCompile_46.DLL` or `D3DCompile_47.DLL` side-by-side with your application copying the file from the REDIST folder. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
 
     %ProgramFiles(x86)%\Windows kits\8.0\Redist\D3D\arm, x86 or x64
     
