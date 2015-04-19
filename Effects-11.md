@@ -44,3 +44,19 @@ In your application's project, right-click on the Project and use "References...
 
 See the [Visual C++ Team Blog](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx)
 
+# Using NuGet package manager
+Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11". Use Id: [fx11_desktop_2013](https://www.nuget.org/packages/fx11_desktop_2013/) for Windows desktop C++ applications building with the VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher
+You should use the NuGet interface to check for updates if you have an older version installed.
+
+# Dependencies 
+The Effects 11 library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chuckw/archive/2012/05/07/hlsl-fxc-and-d3dcompile.aspx) to be present at runtime, and the EXE project must link to d3dcompiler.lib.
+
+* When using the Windows 8.1 SDK and targeting only Windows 8.1, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
+
+* When using the Windows 8.x SDK and targeting Windows Vista or later, you can include the `D3DCompile_46` or `D3DCompile_47` DLL side-by-side with your application copying the file from the REDIST folder. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
+
+    %ProgramFiles(x86)%\Windows kits\8.0\Redist\D3D\arm, x86 or x64
+    
+    %ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64
+
+When using the legacy DirectX SDK (June 2010) and D3DCompile_43.DLL, you must make use of the legacy [DirectSetup](http://blogs.msdn.com/b/chuckw/archive/2010/09/08/not-so-direct-setup.aspx) deployment model. It is recommended that you make use of the [April 2011 version](http://blogs.msdn.com/b/chuckw/archive/2011/04/19/dxsetup-update.aspx).
