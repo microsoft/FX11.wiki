@@ -19,3 +19,5 @@
 [DirectXTex](https://github.com/Microsoft/DirectXTex)
 
 [DXUT11](https://github.com/Microsoft/DXUT)
+
+[DirectX SDK Samples](https://github.com/walbourn/directx-sdk-samples)
