@@ -15,7 +15,7 @@ Effects 11 is being provided as a porting aid for older code that makes use of t
 * The `fx_5_0` profile support in the HLSL compiler is deprecated, and does not fully support DirectX 11.1 HLSL features such as minimum precision types.  It is supported in the Windows 8.x SDK version of the HLSL compiler (FXC.EXE) and D3DCompile API (#46), is supported but generates a deprecation warning with D3DCompile API (#47), and *could be removed in a future update*.
 
 # CodePlex
-FX11 is hosted on [CodePlex](http://go.microsoft.com/fwlink/p/?LinkId=271568). See that website for documentation, issues tracking, and discussions.
+FX11 is hosted on [CodePlex](https://fx11.codeplex.com/). See that website for documentation, issues tracking, and discussions.
 
 # NuGet
 FX11 is also available on NuGet
