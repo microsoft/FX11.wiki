@@ -1,6 +1,6 @@
 http://go.microsoft.com/fwlink/?LinkId=271568
 
-![DirectX Logo](https://github.com/Microsoft/FX11/wiki/X_jpg.jpg) **Effects for Direct3D 11 (FX11)** is a management runtime for authoring HLSL shaders, render state, and runtime variables together.in C++.
+![DirectX Logo](https://github.com/Microsoft/FX11/wiki/X_jpg.jpg) **Effects for Direct3D 11 (FX11)** is a management runtime for authoring HLSL shaders, render state, and runtime variables together in C++.
 
 See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2012/10/24/effects-for-direct3d-11-update.aspx) for an overview.
 
