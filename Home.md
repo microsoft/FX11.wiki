@@ -6,6 +6,8 @@ See this [blog post](http://blogs.msdn.com/b/chuckw/archive/2012/10/24/effects-f
 
 [[Effects 11]] library
 
+[[Samples]]
+
 [[Resources]]
 
 # Disclaimer
