@@ -5,21 +5,21 @@ The original Effects 11 library is documented on MSDN.
 [Reference](http://msdn.microsoft.com/en-us/library/windows/desktop/ff728664.aspx)
 
 # API Differences from the original Effects 11
-* SetBool, GetBool, SetBoolArray, SetBoolArray, SetBoolVector, GetBoolVector, SetBoolVectorArray, and GetBoolVectorArray use the C++ bool type rather than the Windows BOOL type. Note sizeof(bool) == 1 and sizeof(BOOL) == 4.
+* ``SetBool``, ``GetBool``, ``SetBoolArray``, ``SetBoolArray``, ``SetBoolVector``, ``GetBoolVector``, ``SetBoolVectorArray``, and ``GetBoolVectorArray`` use the C++ bool type rather than the Windows BOOL type. Note ``sizeof(bool) == 1`` and ``sizeof(BOOL) == 4``.
 
-* ID3DX11EffectMatrixVariable includes some additional methods: SetMatrixPointerArray, GetMatrixPointerArray, SetMatrixTransposePointerArray, and GetMatrixTransposePointerArray
+* ``ID3DX11EffectMatrixVariable`` includes some additional methods: ``SetMatrixPointerArray``, ``GetMatrixPointerArray``, ``SetMatrixTransposePointerArray``, and ``GetMatrixTransposePointerArray``.
 
-* D3DX11CreateEffectFromMemory takes an optional parameter which is used in the DEBUG version for 'debug object naming'.
+* **D3DX11CreateEffectFromMemory** takes an optional parameter which is used in the DEBUG version for 'debug object naming'.
 
-* D3DX11CreateEffectFromFile loads a binary shader blob and create an effect instance from it. This is the 'disk' version of the original D3DX11CreateEffectFromMemory function.
+* **D3DX11CreateEffectFromFile** loads a binary shader blob and create an effect instance from it. This is the 'disk' version of the original ``D3DX11CreateEffectFromMemory`` function.
 
-* D3DX11CompileEffectFromMemory will compile text-based FX shader source in memory using the D3DCompile APIs and then create an effect instance from it.
+* **D3DX11CompileEffectFromMemory** will compile text-based FX shader source in memory using the D3DCompile APIs and then create an effect instance from it.
 
-* D3DX11CompileEffectFromFile will compile a text-based FX shader file using the D3DCompile APIs and then create an effect instance from it.
+* **D3DX11CompileEffectFromFile** will compile a text-based FX shader file using the D3DCompile APIs and then create an effect instance from it.
 
-* The following types are now derived from IUnknown: ID3DX11EffectType, ID3DX11EffectVariable, ID3DX11EffectPass, ID3DX11EffectTechnique, ID3DX11EffectGroup. Note that these objects do not follow standard COM reference-counting rules and they are released when the parent ID3DX11Effect is released. This is mostly to simplify use of Effects 11 from managed languages.
+* The following types are now derived from ``IUnknown``: ``ID3DX11EffectType``, ``ID3DX11EffectVariable``, ``I3DX11EffectPass``, ``ID3DX11EffectTechnique``, ``ID3DX11EffectGroup``. Note that these objects do not follow standard COM reference-counting rules and they are released when the parent ``ID3DX11Effect`` is released. This is mostly to simplify use of Effects 11 from managed languages.
 
-* The `#define D3DX11_EFFECTS_VERSION` indicates the release version as a decimal number.
+* The ``#define D3DX11_EFFECTS_VERSION`` indicates the release version as a decimal number.
 
 # Building
 This code is designed to build with Visual Studio 2010 or later. It requires d3dcompiler.h and other Direct3D 11 headers from either the Windows 8.x SDK or the legacy DirectX SDK. Visual Studio 2012 or later includes the Windows 8.x SDK. Visual Studio 2010 users can use the legacy DirectX SDK or install the [standalone Windows 8.1 SDK]( http://go.microsoft.com/fwlink/?LinkID=323507). Details on using the Windows 8.x SDK with VS 2010 are described on the [Visual C++ Team Blog](http://blogs.msdn.com/b/vcblog/archive/2012/11/23/using-the-windows-8-sdk-with-visual-studio-2010-configuring-multiple-projects.aspx).
@@ -60,3 +60,7 @@ The Effects 11 library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chu
     %ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64
 
 When using the legacy DirectX SDK (June 2010) and D3DCompile_43.DLL, you must make use of the legacy [DirectSetup](http://blogs.msdn.com/b/chuckw/archive/2010/09/08/not-so-direct-setup.aspx) deployment model. It is recommended that you make use of the [April 2011 version](http://blogs.msdn.com/b/chuckw/archive/2011/04/19/dxsetup-update.aspx).
+
+# Release Notes
+The Visual Studio 2012 graphics diagnostics feature has had some problems when trying to debug ``fx_5_0` profile shaders. You may want to try the latest [VS 2012 Update](http://go.microsoft.com/fwlink/?LinkID=290979)
+
