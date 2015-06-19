@@ -15,5 +15,5 @@ _pDevice_: Direct3D device for creating rendering resources and modifying state
 
 _ppEffect_: Pointer to the newly created effect instance.
 
-! Remark
+# Remark
 This is the 'disk file' version of the original [D3DX11CreateEffectFromMemory](http://msdn.microsoft.com/en-us/library/windows/desktop/ff476273.aspx)
