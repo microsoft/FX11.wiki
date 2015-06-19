@@ -1,0 +1,19 @@
+Creates an effect from a complied shader blob on disk.
+
+    HRESULT WINAPI D3DX11CreateEffectFromFile(
+       LPCWSTR pFileName,
+       UINT FXFlags,
+       ID3D11Device *pDevice,
+       ID3DX11Effect **ppEffect );
+
+# Parameters
+_pFileName_: Pointer to filename of compiled shader blob (should have been compiled using the ``fx_5_0`` profile).
+
+_FXFlags_: Same as D3DCompile Flags2. See [D3DCOMPILE_EFFECT](http://msdn.microsoft.com/en-us/library/gg615084.aspx) constants.
+
+_pDevice_: Direct3D device for creating rendering resources and modifying state
+
+_ppEffect_: Pointer to the newly created effect instance.
+
+! Remark
+This is the 'disk file' version of the original [D3DX11CreateEffectFromMemory](http://msdn.microsoft.com/en-us/library/windows/desktop/ff476273.aspx)
