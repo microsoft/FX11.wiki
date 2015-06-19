@@ -16,7 +16,7 @@ _srcName_: Optional source name used in compile error output and for 'debug obje
 
 _pDefines_: An array of nul-terminated macro definitions. See [D3D_SHADER_MACRO](http://msdn.microsoft.com/en-us/library/ff728732.aspx)
 
-_pInclude_: A pointer to a ID3DInclude for handling include files. Can be set to ``D3D_COMPILE_STANDARD_FILE_INCLUDE`` when using D3DCompile #46 or later. Setting this to nullptr will cause an error if the source contains an ``#include` statement. See [ID3DInclude](http://msdn.microsoft.com/en-us/library/ff728746.aspx)
+_pInclude_: A pointer to a ID3DInclude for handling include files. Can be set to ``D3D_COMPILE_STANDARD_FILE_INCLUDE`` when using D3DCompile #46 or later. Setting this to nullptr will cause an error if the source contains an ``#include`` statement. See [ID3DInclude](http://msdn.microsoft.com/en-us/library/ff728746.aspx)
 
 _HLSLFlags_: Same as D3DCompile Flags1. See [D3DCOMPILE](http://msdn.microsoft.com/en-us/library/gg615083.aspx) constants.
 
