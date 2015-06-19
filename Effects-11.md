@@ -11,11 +11,11 @@ The original Effects 11 library is documented on MSDN.
 
 * **D3DX11CreateEffectFromMemory** takes an optional parameter which is used in the DEBUG version for 'debug object naming'.
 
-* **D3DX11CreateEffectFromFile** loads a binary shader blob and create an effect instance from it. This is the 'disk' version of the original ``D3DX11CreateEffectFromMemory`` function.
+* [[D3DX11CreateEffectFromFile]] loads a binary shader blob and create an effect instance from it. This is the 'disk' version of the original ``D3DX11CreateEffectFromMemory`` function.
 
-* **D3DX11CompileEffectFromMemory** will compile text-based FX shader source in memory using the D3DCompile APIs and then create an effect instance from it.
+* [[D3DX11CompileEffectFromMemory]] will compile text-based FX shader source in memory using the D3DCompile APIs and then create an effect instance from it.
 
-* **D3DX11CompileEffectFromFile** will compile a text-based FX shader file using the D3DCompile APIs and then create an effect instance from it.
+* [[D3DX11CompileEffectFromFile]] will compile a text-based FX shader file using the D3DCompile APIs and then create an effect instance from it.
 
 * The following types are now derived from ``IUnknown``: ``ID3DX11EffectType``, ``ID3DX11EffectVariable``, ``I3DX11EffectPass``, ``ID3DX11EffectTechnique``, ``ID3DX11EffectGroup``. Note that these objects do not follow standard COM reference-counting rules and they are released when the parent ``ID3DX11Effect`` is released. This is mostly to simplify use of Effects 11 from managed languages.
 
