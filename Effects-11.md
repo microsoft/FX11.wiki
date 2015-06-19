@@ -9,7 +9,7 @@ The original Effects 11 library is documented on MSDN.
 
 * ``ID3DX11EffectMatrixVariable`` includes some additional methods: ``SetMatrixPointerArray``, ``GetMatrixPointerArray``, ``SetMatrixTransposePointerArray``, and ``GetMatrixTransposePointerArray``.
 
-* **D3DX11CreateEffectFromMemory** takes an optional parameter which is used in the DEBUG version for 'debug object naming'.
+* [[D3DX11CreateEffectFromMemory]] takes an optional parameter which is used in the DEBUG version for 'debug object naming'.
 
 * [[D3DX11CreateEffectFromFile]] loads a binary shader blob and create an effect instance from it. This is the 'disk' version of the original ``D3DX11CreateEffectFromMemory`` function.
 
