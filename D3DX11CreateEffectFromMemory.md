@@ -10,7 +10,7 @@ Creates an effect from a complied shader blob in memory.
 
 _pData_, _DataLength_: Pointer to memory buffer containing the compiled shader blob (should have been compiled using the ``fx_5_0`` profile).
 
-_FXFlags_: Same as D3DCompile Flags2. See [D3DCOMPILE_EFFECT](url:http://msdn.microsoft.com/en-us/library/gg615084.aspx) constants.
+_FXFlags_: Same as D3DCompile Flags2. See [D3DCOMPILE_EFFECT](http://msdn.microsoft.com/en-us/library/gg615084.aspx) constants.
 
 _pDevice_: Direct3D device for creating rendering resources and modifying state
 
