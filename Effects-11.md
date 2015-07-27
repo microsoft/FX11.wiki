@@ -55,8 +55,6 @@ The Effects 11 library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chu
         
     ``%ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64``
 
-When using the legacy DirectX SDK (June 2010) and D3DCompile_43.DLL, you must make use of the legacy [DirectSetup](http://blogs.msdn.com/b/chuckw/archive/2010/09/08/not-so-direct-setup.aspx) deployment model. It is recommended that you make use of the [April 2011 version](http://blogs.msdn.com/b/chuckw/archive/2011/04/19/dxsetup-update.aspx).
-
 # Release Notes
 The Visual Studio 2012 graphics diagnostics feature has had some problems when trying to debug ``fx_5_0` profile shaders. You may want to try the latest [VS 2012 Update](http://go.microsoft.com/fwlink/?LinkID=290979)
 
