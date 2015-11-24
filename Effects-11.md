@@ -30,9 +30,9 @@ This library has been updated to work without requiring any content from the Dir
 ## Using project-to-project references
 In your application's solution, right-click on the Solution and use "Add \ Existing Project..." to add the appropriate .vcxproj file to your solution.
 
-* _Effects11_2015_ is for Windows desktop applications building with VS 2015.
-* _Effects11_2013_ is for Windows desktop applications building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher. 
-* _Effects11_2012_ is for Windows desktop applications building with VS 2012 Express for Desktop, VS 2012 Professional or higher 
+* _Effects11_2015_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher
+* _Effects11_2013_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher
+* _Effects11_2012_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2012 Express for Desktop, VS 2012 Professional or higher
 
 In your application's project, right-click on the Project and use "References...", then "Add New Reference...", and then check the Effects11 project name and click OK.
 
