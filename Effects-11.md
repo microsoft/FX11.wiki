@@ -22,7 +22,7 @@ The original Effects 11 library is documented on MSDN.
 * The ``#define D3DX11_EFFECTS_VERSION`` indicates the release version as a decimal number.
 
 # Building
-This code is designed to build with Visual Studio 2012 or later. It requires d3dcompiler.h and other Direct3D 11 headers from the Windows 8.x SDK. Visual Studio 2012 or later includes the Windows 8.x SDK.
+This code is designed to build with Visual Studio 2013 or later. It requires d3dcompiler.h and other Direct3D 11 headers from the Windows 8.x SDK. Visual Studio 2013 or later includes the Windows 8.1 SDK.
 
 This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](http://msdn.microsoft.com/en-us/library/ee663275.aspx) and [Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx)
 
@@ -32,7 +32,6 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 
 * _Effects11_2015_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher
 * _Effects11_2013_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher
-* _Effects11_2012_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2012 Express for Desktop, VS 2012 Professional or higher
 
 In your application's project, right-click on the Project and use "References...", then "Add New Reference...", and then check the Effects11 project name and click OK.
 
@@ -54,7 +53,3 @@ The Effects 11 library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chu
     ``%ProgramFiles(x86)%\Windows kits\8.0\Redist\D3D\arm, x86 or x64``
         
     ``%ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64``
-
-# Release Notes
-The Visual Studio 2012 graphics diagnostics feature has had some problems when trying to debug ``fx_5_0` profile shaders. You may want to try the latest [VS 2012 Update](http://go.microsoft.com/fwlink/?LinkID=290979)
-
