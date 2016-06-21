@@ -28,3 +28,7 @@ FX11 is also available on NuGet
 
 # Porting from D3DX
 See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without-d3dx.aspx) for a complete listing of D3DX equivalents.
+
+# Credits
+
+The Effects library is the work of Ian McIntyre and Craig Peeper with contributions from Chuck Walbourn.
