@@ -31,4 +31,4 @@ See [this post](http://blogs.msdn.com/b/chuckw/archive/2013/08/21/living-without
 
 # Credits
 
-The Effects library is the work of Anuj Gosalia, Relja Markovic, Ian McIntyre, Kutta Srinivasan, and Craig Peeper with contributions from Kev Gee and Chuck Walbourn.
+The Effects library is the work of Anuj Gosalia, Relja Markovic, Ian McIntyre, Kutta Srinivasan, and Craig Peeper with contributions from Kev Gee, Sam Glassenberg, and Chuck Walbourn.
