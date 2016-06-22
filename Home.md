@@ -35,4 +35,4 @@ The Effects library for Direct3D 9 (FX9) was the work of Loren McQuade with cont
 
 The Effects library for Direct3D 10 (FX10) was the work of John Rapp and Kutta Srinivasan as a rewrite of the FX9 library with contributions from Anuj Gosalia, Kev Gee, Sam Glassenberg, Relja Markovic, and Ian McIntyre.
 
-The Effects library for Direct3D 11 (FX11) is the work of Ian McIntyre based on FX10 with contributions from Michael Moneppo and Chuck Walbourn.
+The Effects library for Direct3D 11 (FX11) is the work of Ian McIntyre based on FX10 with contributions from Chuck Walbourn.
