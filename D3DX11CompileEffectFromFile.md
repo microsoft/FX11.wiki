@@ -8,6 +8,8 @@ Compiles text-based FX source file using the ``fx_5_0`` profile and then creates
        ID3DX11Effect **ppEffect,
        ID3DBlob **ppErrors );
 
+_This function is not present in the legacy DirectX SDK version of Effects 11._
+
 # Parameters
 
 _pFileName_: Filename and path to FX source file
