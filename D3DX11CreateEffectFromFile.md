@@ -6,6 +6,8 @@ Creates an effect from a complied shader blob on disk.
        ID3D11Device *pDevice,
        ID3DX11Effect **ppEffect );
 
+_This function is not present in the legacy DirectX SDK version of Effects 11._
+
 # Parameters
 _pFileName_: Pointer to filename of compiled shader blob (should have been compiled using the ``fx_5_0`` profile).
 
