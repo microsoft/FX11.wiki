@@ -8,6 +8,8 @@ Compiles text-based FX source in memory using the ``fx_5_0`` profile and then cr
        ID3DX11Effect **ppEffect,
        ID3DBlob **ppErrors );
 
+_This function is not present in the legacy DirectX SDK version of Effects 11._
+
 # Parameters
 
 _pData_, _DataLength_: Pointer to memory buffer containing the FX source to compile.
