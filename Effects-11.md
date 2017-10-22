@@ -30,8 +30,36 @@ This library has been updated to work without requiring any content from the Dir
 ## Using project-to-project references
 In your application's solution, right-click on the Solution and use "Add \ Existing Project..." to add the appropriate .vcxproj file to your solution.
 
-* _Effects11_2015_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher
-* _Effects11_2013_ is for Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher
+<table>
+ <tr>
+  <td>Effects11_2017_Win10</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (15063).</td>
+ </tr>
+</table>
+
+> For VS 2017, use of the [15.3 update](https://blogs.msdn.microsoft.com/chuckw/2017/08/14/visual-studio-2017-15-3-update/) or later is recommended.
+
+<table>
+ <tr>
+  <td>Effects11_2015</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
+ </tr>
+ <tr>
+  <td>Effects11_2015_Win10</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher using the Windows SDK (14393).</td>
+ </tr>
+</table>
+
+> For VS 2015, use of the [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/) is recommended.
+
+<table>
+ <tr>
+  <td>Effects11_2013</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher.</td>
+ </tr>
+</table>
+
+> For VS 2013, use of the [Update 5](https://blogs.msdn.microsoft.com/chuckw/2015/07/20/visual-studio-2013-update-5/) is recommended.
 
 In your application's project, right-click on the Project and use "References...", then "Add New Reference...", and then check the Effects11 project name and click OK.
 
@@ -40,7 +68,11 @@ In your application's project, right-click on the Project and use "References...
 See the [Visual C++ Team Blog](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx)
 
 # Using NuGet package manager
-Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11". Use Id: [fx11_desktop_2013](https://www.nuget.org/packages/fx11_desktop_2013/) for Windows desktop C++ applications building with the VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher
+Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11".
+
+* Use Id: [fx11_desktop_2013](https://www.nuget.org/packages/fx11_desktop_2013/) for Windows desktop C++ applications building with the VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher.
+* Use Id: [fx11_desktop_2015](https://www.nuget.org/packages/fx11_desktop_2015/) for Windows desktop C++ applications building with VS 2015 or VS 2017 Community, VS 2015 or VS 2015 Professional or higher.
+
 You should use the NuGet interface to check for updates if you have an older version installed.
 
 # Dependencies 
