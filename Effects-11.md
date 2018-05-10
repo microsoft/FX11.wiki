@@ -22,9 +22,9 @@ The original Effects 11 library is documented on MSDN.
 * The ``#define D3DX11_EFFECTS_VERSION`` indicates the release version as a decimal number.
 
 # Building
-This code is designed to build with Visual Studio 2013 or later. It requires d3dcompiler.h and other Direct3D 11 headers from the Windows 8.x SDK. Visual Studio 2013 or later includes the Windows 8.1 SDK.
+This code is designed to build with Visual Studio 2015 or later. It requires d3dcompiler.h and other Direct3D 11 headers from the Windows 8.x SDK. Visual Studio 2015 or later includes the Windows 8.1 SDK / Windows 10 SDK.
 
-This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](http://msdn.microsoft.com/en-us/library/ee663275.aspx) and [Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx)
+This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](http://msdn.microsoft.com/en-us/library/ee663275.aspx), [Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx), [Where is the DirectX SDK (2015 Edition)?](https://blogs.msdn.microsoft.com/chuckw/2015/08/05/where-is-the-directx-sdk-2015-edition/), and [The Zombie DirectX SDK](https://blogs.msdn.microsoft.com/chuckw/2015/03/23/the-zombie-directx-sdk/).
 
 # Adding to a VS solution
 ## Using project-to-project references
@@ -33,11 +33,11 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 <table>
  <tr>
   <td>Effects11_2017_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (15063).</td>
+  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (16299).</td>
  </tr>
 </table>
 
-> For VS 2017, use of the [15.3 update](https://blogs.msdn.microsoft.com/chuckw/2017/08/14/visual-studio-2017-15-3-update/) or later is recommended.
+> For VS 2017, use of the [15.4 update](https://blogs.msdn.microsoft.com/chuckw/2017/10/11/windows-10-fall-creators-update-sdk/) or later is recommended.
 
 <table>
  <tr>
@@ -52,15 +52,6 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 
 > For VS 2015, use of the [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/) is recommended.
 
-<table>
- <tr>
-  <td>Effects11_2013</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher.</td>
- </tr>
-</table>
-
-> For VS 2013, use of the [Update 5](https://blogs.msdn.microsoft.com/chuckw/2015/07/20/visual-studio-2013-update-5/) is recommended.
-
 In your application's project, right-click on the Project and use "References...", then "Add New Reference...", and then check the Effects11 project name and click OK.
 
  In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `Effects11\Inc;`--assuming you have the Effects11 folder in the same directory as your sln file, it should be `$(SolutionDir$)\Effects11\Inc;`--to the Additional Include Directories properties. Click Apply.
@@ -70,7 +61,6 @@ See the [Visual C++ Team Blog](http://blogs.msdn.com/b/vcblog/archive/2010/05/03
 # Using NuGet package manager
 Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11".
 
-* Use Id: [fx11_desktop_2013](https://www.nuget.org/packages/fx11_desktop_2013/) for Windows desktop C++ applications building with the VS 2013 Express for Desktop, VS 2013 Community, VS 2013 Professional or higher.
 * Use Id: [fx11_desktop_2015](https://www.nuget.org/packages/fx11_desktop_2015/) for Windows desktop C++ applications building with VS 2015 or VS 2017 Community, VS 2015 or VS 2015 Professional or higher.
 
 You should use the NuGet interface to check for updates if you have an older version installed.
