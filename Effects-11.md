@@ -17,6 +17,8 @@ The original Effects 11 library is documented on MSDN.
 
 * [[D3DX11CompileEffectFromFile]] will compile a text-based FX shader file using the D3DCompile APIs and then create an effect instance from it.
 
+* [[D3DX11DebugMute]] to control the output of diagnostic messages in Debug builds.
+
 * The following types are now derived from ``IUnknown``: ``ID3DX11EffectType``, ``ID3DX11EffectVariable``, ``I3DX11EffectPass``, ``ID3DX11EffectTechnique``, ``ID3DX11EffectGroup``. Note that these objects do not follow standard COM reference-counting rules and they are released when the parent ``ID3DX11Effect`` is released. This is mostly to simplify use of Effects 11 from managed languages.
 
 * The ``#define D3DX11_EFFECTS_VERSION`` indicates the release version as a decimal number.
