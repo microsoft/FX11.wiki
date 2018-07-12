@@ -1,4 +1,4 @@
-Controls the output of diagnostic information in Debug builds.
+Controls the output of diagnostic information in Debug builds. It has no effect in Release builds.
 
     bool D3DX11DebugMute(bool mute);
 
