@@ -6,7 +6,7 @@ _This function is not present in the legacy DirectX SDK version of Effects 11._
 
 # Parameters
 
-_mute_: If set to false, debug output is suppresses. If set to true (the default), any diagnostic message is output to the debug window.
+_mute_: If set to false, debug output is suppressed. If set to true (the default), any diagnostic message is output to the debug window.
 
 # Return value
 
