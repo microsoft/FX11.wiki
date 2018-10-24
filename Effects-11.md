@@ -75,3 +75,5 @@ The Effects 11 library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chu
 * When using the Windows 8.1 SDK / Windows 10 SDK and targeting Windows Vista or later, you can include the `D3DCompile_47.DLL` side-by-side with your application copying the file from the REDIST folder. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
         
     ``%ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64``
+
+    ``%ProgramFiles(x86)%\Windows kits\10\Redist\D3D\x86 or x64``
