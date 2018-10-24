@@ -70,10 +70,8 @@ You should use the NuGet interface to check for updates if you have an older ver
 # Dependencies 
 The Effects 11 library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chuckw/archive/2012/05/07/hlsl-fxc-and-d3dcompile.aspx) to be present at runtime, and the EXE project must link to d3dcompiler.lib.
 
-* When using the Windows 8.1 SDK and targeting only Windows 8.1, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
+* When using the Windows 8.1 SDK or later and targeting only Windows 8.1 or later, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
 
-* When using the Windows 8.x SDK and targeting Windows Vista or later, you can include the `D3DCompile_46.DLL` or `D3DCompile_47.DLL` side-by-side with your application copying the file from the REDIST folder. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
-
-    ``%ProgramFiles(x86)%\Windows kits\8.0\Redist\D3D\arm, x86 or x64``
+* When using the Windows 8.1 SDK / Windows 10 SDK and targeting Windows Vista or later, you can include the `D3DCompile_47.DLL` side-by-side with your application copying the file from the REDIST folder. Note that support for the fx_5_0 profile is deprecated with the #47 compiler.
         
     ``%ProgramFiles(x86)%\Windows kits\8.1\Redist\D3D\arm, x86 or x64``
