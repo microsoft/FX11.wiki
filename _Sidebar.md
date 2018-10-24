@@ -1,6 +1,8 @@
 # For Use
 * Windows desktop apps
-* Windows 7
+* Windows 10
+* Windows 8.1
+* Windows 7 Service Pack 1
 * Windows Vista Service Pack 2 with KB971644
 
 # For Development
