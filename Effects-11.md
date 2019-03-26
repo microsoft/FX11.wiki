@@ -26,7 +26,7 @@ The original Effects 11 library is documented on MSDN.
 # Building
 This code is designed to build with Visual Studio 2015 or later. It requires d3dcompiler.h and other Direct3D 11 headers from the Windows 8.1 SDK or Windows 10 SDK which is included with VS 2015 or later.
 
-This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](http://msdn.microsoft.com/en-us/library/ee663275.aspx), [Where is the DirectX SDK (2013 Edition)?](http://blogs.msdn.com/b/chuckw/archive/2013/07/01/where-is-the-directx-sdk-2013-edition.aspx), [Where is the DirectX SDK (2015 Edition)?](https://blogs.msdn.microsoft.com/chuckw/2015/08/05/where-is-the-directx-sdk-2015-edition/), and [The Zombie DirectX SDK](https://blogs.msdn.microsoft.com/chuckw/2015/03/23/the-zombie-directx-sdk/).
+This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](http://msdn.microsoft.com/en-us/library/ee663275.aspx), [Where is the DirectX SDK (2013 Edition)?](https://walbourn.github.io/where-is-the-directx-sdk-2013-edition/), [Where is the DirectX SDK (2015 Edition)?](https://aka.ms/dxsdk), and [The Zombie DirectX SDK](https://aka.ms/AA4gfea).
 
 # Adding to a VS solution
 ## Using project-to-project references
@@ -39,7 +39,7 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
-> For VS 2017, use of the [15.7 update](https://blogs.msdn.microsoft.com/chuckw/2018/05/07/vs-2017-15-7-update/) or later is recommended.
+> For VS 2017, use of the [15.7 update](https://walbourn.github.io/vs-2017-15-7-update/) or later is recommended.
 
 <table>
  <tr>
@@ -52,13 +52,13 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
  </tr>
 </table>
 
-> For VS 2015, use of the [Update 3](https://blogs.msdn.microsoft.com/chuckw/2016/06/27/visual-studio-2015-update-3/) is recommended.
+> For VS 2015, use of the [Update 3](https://walbourn.github.io/visual-studio-2015-update-3/) is recommended.
 
 In your application's project, right-click on the Project and use "References...", then "Add New Reference...", and then check the Effects11 project name and click OK.
 
  In your application's project settings, on the "C++ / General" page set Configuration to "All Configurations", set Platform to "All Platforms", and then add the relative path to `Effects11\Inc;`--assuming you have the Effects11 folder in the same directory as your sln file, it should be `$(SolutionDir$)\Effects11\Inc;`--to the Additional Include Directories properties. Click Apply.
 
-See the [Visual C++ Team Blog](http://blogs.msdn.com/b/vcblog/archive/2010/05/03/flexible-project-to-project-references.aspx)
+See the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexible-project-to-project-references/)
 
 # Using NuGet package manager
 Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11".
@@ -68,7 +68,7 @@ Alternatively you can use NuGet to install the Effects 11 package. Use Project /
 You should use the NuGet interface to check for updates if you have an older version installed.
 
 # Dependencies 
-The Effects 11 library requires the [D3DCompile DLL](http://blogs.msdn.com/b/chuckw/archive/2012/05/07/hlsl-fxc-and-d3dcompile.aspx) to be present at runtime, and the EXE project must link to d3dcompiler.lib.
+The Effects 11 library requires the [D3DCompile DLL](https://aka.ms/Tuoxjdx) to be present at runtime, and the EXE project must link to d3dcompiler.lib.
 
 * When targeting Windows 8.1 or later, you can rely on the `D3DCompile_47.DLL` to be present on the system as part of the OS image.
 
