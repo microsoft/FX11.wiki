@@ -34,21 +34,28 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 
 <table>
  <tr>
-  <td>Effects11_2017_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17134).</td>
+  <td>Effects11_2019_Win10</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2019 Community, Professional or higher with the Windows 10 SDK (17763) or later.</td>
  </tr>
 </table>
 
-> For VS 2017, use of the [15.7 update](https://walbourn.github.io/vs-2017-15-7-update/) or later is recommended.
+<table>
+ <tr>
+  <td>Effects11_2017_Win10</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17763).</td>
+ </tr>
+</table>
+
+> For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) or later is recommended.
 
 <table>
  <tr>
   <td>Effects11_2015</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher.</td>
  </tr>
  <tr>
   <td>Effects11_2015_Win10</td>
-  <td>Windows desktop applications for Windows Vista SP2 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher using the Windows SDK (14393).</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2015 Express for Desktop, VS 2015 Community, VS 2015 Professional or higher using the Windows SDK (14393).</td>
  </tr>
 </table>
 
@@ -63,7 +70,7 @@ See the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexible-p
 # Using NuGet package manager
 Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11".
 
-* Use Id: [fx11_desktop_2015](https://www.nuget.org/packages/fx11_desktop_2015/) for Windows desktop C++ applications building with VS 2015 or VS 2017 Community, VS 2015 or VS 2015 Professional or higher.
+* Use Id: [fx11_desktop_2015](https://www.nuget.org/packages/fx11_desktop_2015/) for Windows desktop C++ applications building with VS 2015, VS 2017, or VS 2019 Community/Professional or higher.
 
 You should use the NuGet interface to check for updates if you have an older version installed.
 
