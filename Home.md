@@ -2,7 +2,7 @@ http://go.microsoft.com/fwlink/?LinkId=271568
 
 [![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/FX11?style=for-the-badge)](https://github.com/microsoft/FX11/releases/latest)
 
-[![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2015?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2015/) [![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2013?label=NuGet%20%28VS%202013%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2013/)
+[![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2015?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2015/)
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/FX11?style=for-the-badge)
 
