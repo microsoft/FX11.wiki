@@ -54,12 +54,33 @@ In your application's project, right-click on the Project and use "References...
 
 See the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexible-project-to-project-references/)
 
-# Using NuGet package manager
+## Using NuGet package manager
 Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11".
 
 * Use Id: [fx11_desktop_2015](https://www.nuget.org/packages/fx11_desktop_2015/) for Windows desktop C++ applications building with VS 2015, VS 2017, or VS 2019 Community/Professional or higher.
 
 You should use the NuGet interface to check for updates if you have an older version installed.
+
+## Using the vcpkg C++ library manager
+_Effects 11_ is also available through the [vcpkg](https://github.com/microsoft/vcpkg) C++ Library Manager.
+
+```
+vcpkg install effects11
+```
+
+For the 64-bit version of the library, use:
+
+```
+vcpkg install effects11:x64-windows
+```
+
+For the Universal Windows Platform (UWP) versions, use:
+
+```
+vcpkg install effects11:x64-uwp
+```
+
+> ``arm``, ``arm64``, ``x86``, ``x64``, ``windows``, and ``uwp`` triplets are supported.
 
 # Dependencies 
 The Effects 11 library requires the [D3DCompile DLL](https://aka.ms/Tuoxjdx) to be present at runtime, and the EXE project must link to d3dcompiler.lib.
