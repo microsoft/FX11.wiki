@@ -57,9 +57,15 @@ See the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexible-p
 ## Using NuGet package manager
 Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11".
 
-* Use Id: [fx11_desktop_2015](https://www.nuget.org/packages/fx11_desktop_2015/) for Windows desktop C++ applications building with VS 2015, VS 2017, or VS 2019 Community/Professional or higher.
+* Use Id: [fx11_desktop_2017](https://www.nuget.org/packages/fx11_desktop_2017/) for Windows desktop C++ applications building with VS 2017 or VS 2019 Community/Professional or higher.
 
 You should use the NuGet interface to check for updates if you have an older version installed.
+
+### Archived
+These NuGet packages are no longer supported.
+
+* [Windows desktop app using VS 2015](https://www.nuget.org/packages/fx11_desktop_2015)
+* [Windows desktop app using VS 2013](https://www.nuget.org/packages/fx11_desktop_2013)
 
 ## Using the vcpkg C++ library manager
 _Effects 11_ is also available through the [vcpkg](https://github.com/microsoft/vcpkg) C++ Library Manager.
