@@ -1,8 +1,8 @@
-The original Effects 11 library is documented on MSDN.
+The original Effects 11 library is documented on Microsoft Docs.
 
-[Programming Guide](http://msdn.microsoft.com/en-us/library/windows/desktop/ff476136.aspx)
+[Programming Guide](https://docs.microsoft.com/en-us/windows/win32/direct3d11/d3d11-graphics-programming-guide-effects)
 
-[Reference](http://msdn.microsoft.com/en-us/library/windows/desktop/ff728664.aspx)
+[Reference](https://docs.microsoft.com/en-us/windows/win32/direct3d11/d3d11-graphics-reference-effects11)
 
 # API Differences from the original Effects 11
 * ``SetBool``, ``GetBool``, ``SetBoolArray``, ``SetBoolArray``, ``SetBoolVector``, ``GetBoolVector``, ``SetBoolVectorArray``, and ``GetBoolVectorArray`` use the C++ bool type rather than the Windows BOOL type. Note ``sizeof(bool) == 1`` and ``sizeof(BOOL) == 4``.
@@ -26,7 +26,7 @@ The original Effects 11 library is documented on MSDN.
 # Building
 This code is designed to build with Visual Studio 2015 or later. It requires d3dcompiler.h and other Direct3D 11 headers from the Windows 8.1 SDK or Windows 10 SDK which is included with VS 2015 or later.
 
-This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](https://docs.microsoft.com/en-us/windows/desktop/directx-sdk--august-2009-), [Where is the DirectX SDK (2013 Edition)?](https://walbourn.github.io/where-is-the-directx-sdk-2013-edition/), [Where is the DirectX SDK (2015 Edition)?](https://aka.ms/dxsdk), and [The Zombie DirectX SDK](https://aka.ms/AA4gfea).
+This library has been updated to work without requiring any content from the DirectX SDK. For details, see [Where is the DirectX SDK?](https://docs.microsoft.com/en-us/windows/desktop/directx-sdk--august-2009-), [Where is the DirectX SDK (2021 Edition)?](https://aka.ms/dxsdk), and [The Zombie DirectX SDK](https://aka.ms/AA4gfea).
 
 # Adding to a VS solution
 ## Using project-to-project references
