@@ -29,7 +29,7 @@ FX11 was formerly hosted on [CodePlex](https://fx11.codeplex.com/).
 
 # NuGet
 FX11 is also available on NuGet
-* [Windows desktop apps using VS 2015](https://www.nuget.org/packages/fx11_desktop_2015/)
+* [Windows desktop apps using VS 2017/VS 2019](https://www.nuget.org/packages/fx11_desktop_2017/)
 
 # Porting from D3DX
 See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
