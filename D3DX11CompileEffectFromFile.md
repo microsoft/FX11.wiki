@@ -21,7 +21,7 @@ _This function is not present in the legacy DirectX SDK version of Effects 11._
 
 _pFileName_: Filename and path to FX source file.
 
-_pDefines_: An array of nul-terminated macro definitions. See [[D3D_SHADER_MACRO](https://docs.microsoft.com/windows/win32/api/d3dcommon/ns-d3dcommon-d3d_shader_macro).
+_pDefines_: An array of nul-terminated macro definitions. See [D3D_SHADER_MACRO](https://docs.microsoft.com/windows/win32/api/d3dcommon/ns-d3dcommon-d3d_shader_macro).
 
 _pInclude_: A pointer to a ID3DInclude for handling include files. Can be set to ``D3D_COMPILE_STANDARD_FILE_INCLUDE`` when using D3DCompile #46 or later. Setting this to nullptr will cause an error if the source contains an ``#include`` statement. See [ID3DInclude](https://docs.microsoft.com/windows/win32/api/d3dcommon/nn-d3dcommon-id3dinclude).
 
