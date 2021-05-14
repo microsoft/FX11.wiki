@@ -21,7 +21,7 @@ _pFileName_: Pointer to filename of compiled shader blob (should have been compi
 _FXFlags_: Same as D3DCompile Flags2. See [D3DCOMPILE_EFFECT](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/d3dcompile-effect-constants).
 
 
-_pDevice_: Direct3D device for creating rendering resources and modifying state
+_pDevice_: Direct3D device for creating rendering resources and modifying state.
 
 _ppEffect_: Pointer to the newly created effect instance.
 
