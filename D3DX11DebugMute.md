@@ -4,6 +4,12 @@ Controls the output of diagnostic information in Debug builds. It has no effect 
 
 _This function is not present in the legacy DirectX SDK version of Effects 11._
 
+# Header
+
+```cpp
+#include "d3dx11effect.h"
+```
+
 # Parameters
 
 _mute_: If set to false, debug output is suppressed. If set to true (the default), any diagnostic message is output to the debug window.
