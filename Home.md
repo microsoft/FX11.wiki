@@ -18,7 +18,7 @@ See this [blog post](https://walbourn.github.io/effects-for-direct3d-11-update/)
 
 # Disclaimer
 
-Effects 11 is being provided as a porting aid for older code that makes use of the Effects 10 (FX10) API or Effects 9 (FX9) API in the deprecated D3DX9 library. See [MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/ff476141.aspx) for a list of differences compared to the Effects 10 (FX10) library.
+Effects 11 is being provided as a porting aid for older code that makes use of the Effects 10 (FX10) API or Effects 9 (FX9) API in the deprecated D3DX9 library. See [Microsoft Docs](https://docs.microsoft.com/en-us/windows/win32/direct3d11/d3d11-graphics-programming-guide-effects-differences) for a list of differences compared to the Effects 10 (FX10) library.
 
 * The Effects 11 library is for use in *Win32 desktop applications*. FX11 requires the D3DCompiler API be available at runtime to provide shader reflection functionality, and this API is not deployable for Windows Store apps on Windows 8.0, Windows RT, or Windows phone 8.0.
 
