@@ -10,19 +10,26 @@ Compiles text-based FX source in memory using the ``fx_5_0`` profile and then cr
 
 _This function is not present in the legacy DirectX SDK version of Effects 11._
 
+# Header
+
+```cpp
+#include <d3dcompiler.h>
+#include "d3dx11effect.h"
+```
+
 # Parameters
 
 _pData_, _DataLength_: Pointer to memory buffer containing the FX source to compile.
 
 _srcName_: Optional source name used in compile error output and for 'debug object naming'
 
-_pDefines_: An array of nul-terminated macro definitions. See [D3D_SHADER_MACRO](http://msdn.microsoft.com/en-us/library/ff728732.aspx)
+_pDefines_: An array of nul-terminated macro definitions. See [D3D_SHADER_MACRO](https://docs.microsoft.com/windows/win32/api/d3dcommon/ns-d3dcommon-d3d_shader_macro)
 
-_pInclude_: A pointer to a ID3DInclude for handling include files. Can be set to ``D3D_COMPILE_STANDARD_FILE_INCLUDE`` when using D3DCompile #46 or later. Setting this to nullptr will cause an error if the source contains an ``#include`` statement. See [ID3DInclude](http://msdn.microsoft.com/en-us/library/ff728746.aspx)
+_pInclude_: A pointer to a ID3DInclude for handling include files. Can be set to ``D3D_COMPILE_STANDARD_FILE_INCLUDE`` when using D3DCompile #46 or later. Setting this to nullptr will cause an error if the source contains an ``#include`` statement. See [ID3DInclude](https://docs.microsoft.com/windows/win32/api/d3dcommon/nn-d3dcommon-id3dinclude)
 
-_HLSLFlags_: Same as D3DCompile Flags1. See [D3DCOMPILE](http://msdn.microsoft.com/en-us/library/gg615083.aspx) constants.
+_HLSLFlags_: Same as D3DCompile Flags1. See [D3DCOMPILE](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/d3dcompile-constants) constants.
 
-_FXFlags_: Same as D3DCompile Flags2. See [D3DCOMPILE_EFFECT](http://msdn.microsoft.com/en-us/library/gg615084.aspx) constants.
+_FXFlags_: Same as D3DCompile Flags2. See [D3DCOMPILE_EFFECT](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/d3dcompile-effect-constants) constants.
 
 _pDevice_: Direct3D device for creating rendering resources and modifying state
 
