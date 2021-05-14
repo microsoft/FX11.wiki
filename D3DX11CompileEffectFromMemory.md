@@ -21,7 +21,7 @@ _This function is not present in the legacy DirectX SDK version of Effects 11._
 
 _pData_, _DataLength_: Pointer to memory buffer containing the FX source to compile.
 
-_srcName_: Optional source name used in compile error output and for 'debug object naming'
+_srcName_: Optional source name used in compile error output and for 'debug object naming'.
 
 _pDefines_: An array of nul-terminated macro definitions. See [D3D_SHADER_MACRO](https://docs.microsoft.com/windows/win32/api/d3dcommon/ns-d3dcommon-d3d_shader_macro).
 
