@@ -10,7 +10,7 @@ Compiles text-based FX source in memory using the ``fx_5_0`` profile and then cr
 
 _This function is not present in the legacy DirectX SDK version of Effects 11._
 
-# Header
+# Headers
 
 ```cpp
 #include <d3dcompiler.h>
