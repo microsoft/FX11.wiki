@@ -6,11 +6,19 @@ Creates an effect from a complied shader blob in memory.
        ID3D11Device *pDevice,
        ID3DX11Effect **ppEffect, LPCSTR srcName = nullptr );
 
+# Headers
+
+```cpp
+#include <d3dcompiler.h>
+#include "d3dx11effect.h"
+```
+
 # Parameters
 
 _pData_, _DataLength_: Pointer to memory buffer containing the compiled shader blob (should have been compiled using the ``fx_5_0`` profile).
 
-_FXFlags_: Same as D3DCompile Flags2. See [D3DCOMPILE_EFFECT](http://msdn.microsoft.com/en-us/library/gg615084.aspx) constants. Include the ``<d3dcompiler.h>`` header for these values.
+_FXFlags_: Same as D3DCompile Flags2. See [D3DCOMPILE_EFFECT](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/d3dcompile-effect-constants)
+ constants.
 
 _pDevice_: Direct3D device for creating rendering resources and modifying state
 
@@ -19,4 +27,4 @@ _ppEffect_: Pointer to the newly created effect instance.
 _srcName_: Optional source name used for 'debug object naming'
 
 # Remark
-This is signature compatible with the original [D3DX11CreateEffectFromMemory](https://msdn.microsoft.com/en-us/library/windows/desktop/ff476273.aspx)
+This is signature compatible with the original [D3DX11CreateEffectFromMemory](https://docs.microsoft.com/en-us/windows/win32/direct3d11/d3dx11createeffectfrommemory).
