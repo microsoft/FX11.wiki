@@ -1,10 +1,11 @@
-# MSDN
-[Programmer's Guide](http://msdn.microsoft.com/en-us/library/windows/desktop/ff476136.aspx)
+# Microsoft Docs
+[Programmer's Guide](https://docs.microsoft.com/en-us/windows/win32/direct3d11/d3d11-graphics-programming-guide-effects)
 
-[Reference](http://msdn.microsoft.com/en-us/library/windows/desktop/ff728664.aspx)
+[Reference](https://docs.microsoft.com/en-us/windows/win32/direct3d11/d3d11-graphics-reference-effects11)
 
 # Games for Windows and DirectX SDK Blog
-[GitHub](https://walbourn.github.io/github/)
+
+[Where is the DirectX SDK?](https://aka.ms/dxsdk)
 
 [CodePlex July 2014 Refresh](https://walbourn.github.io/codeplex-july-2014-refresh/)
 
@@ -16,8 +17,4 @@
 
 [HLSL, FXC, and D3DCompile](https://aka.ms/Tuoxjdx)
 
-[Where is the DirectX SDK (2013 Edition)?](https://walbourn.github.io/where-is-the-directx-sdk-2013-edition/)
-
 [DirectX SDKs of a certain age](https://walbourn.github.io/directx-sdks-of-a-certain-age/)
-
-[Where is the DirectX SDK?](https://walbourn.github.io/where-is-the-directx-sdk/)
