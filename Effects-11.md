@@ -35,14 +35,14 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 <table>
  <tr>
   <td>Effects11_2019_Win10</td>
-  <td>Windows desktop applications for Windows 7 or later building with VS 2019 Community, Professional or higher with the Windows 10 SDK (17763) or later.</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2019 Community, Professional or higher with latest Windows SDK.</td>
  </tr>
 </table>
 
 <table>
  <tr>
   <td>Effects11_2017_Win10</td>
-  <td>Windows desktop applications for Windows 7 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (17763).</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (19041).</td>
  </tr>
 </table>
 
