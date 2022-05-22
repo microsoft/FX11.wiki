@@ -13,6 +13,8 @@ http://go.microsoft.com/fwlink/?LinkId=271568
 
 See this [blog post](https://walbourn.github.io/effects-for-direct3d-11-update/) for an overview.
 
+*This project is 'archived'. It is still available for use for legacy projects, but use of it for new projects is not recommended.*
+
 [[Effects 11]] library
 
 [[Samples]]
@@ -27,15 +29,28 @@ Effects 11 is being provided as a porting aid for older code that makes use of t
 
 * The `fx_5_0` profile support in the HLSL compiler is deprecated, and does not fully support DirectX 11.1 HLSL features such as minimum precision types.  It is supported in the Windows 8.x/Windows 10 SDK version of the HLSL compiler (``FXC.EXE``) and D3DCompile API (#46). It generates a deprecation warning with D3DCompile API (#47). It is *not supported* by the Shader Model 6 (``DXC.EXE``) or later [DXIL](https://github.com/Microsoft/DirectXShaderCompiler) compiler.
 
-# CodePlex
-FX11 was formerly hosted on [CodePlex](https://fx11.codeplex.com/).
-
 # NuGet
 FX11 is also available on NuGet
 * [Windows desktop apps using VS 2017/VS 2019](https://www.nuget.org/packages/fx11_desktop_2017/)
 
+# vcpkg C++ Package Manager
+
+Effects for Direct3D 11 has a vcpkg installation [port](https://github.com/microsoft/vcpkg/tree/master/ports/effects11) as well.
+
 # Porting from D3DX
 See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
+
+## Support
+
+For questions, consider using [Stack Overflow](https://stackoverflow.com/questions/tagged/d3dx) with the *d3dx* tag.
+
+## Contributing
+
+This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
+
+## Trademarks
+
+This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party's policies.
 
 # Credits
 
