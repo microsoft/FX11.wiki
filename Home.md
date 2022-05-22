@@ -13,13 +13,13 @@ http://go.microsoft.com/fwlink/?LinkId=271568
 
 See this [blog post](https://walbourn.github.io/effects-for-direct3d-11-update/) for an overview.
 
-*This project is 'archived'. It is still available for use for legacy projects, but use of it for new projects is not recommended.*
-
 [[Effects 11]] library
 
 [[Samples]]
 
 [[Resources]]
+
+*This project is 'archived'. It is still available for use for legacy projects or when using older developer education materials, but use of it for new projects is not recommended.*
 
 # Disclaimer
 
@@ -40,15 +40,15 @@ Effects for Direct3D 11 has a vcpkg installation [port](https://github.com/micro
 # Porting from D3DX
 See [this post](https://aka.ms/Kfsdiu) for a complete listing of D3DX equivalents.
 
-## Support
+# Support
 
 For questions, consider using [Stack Overflow](https://stackoverflow.com/questions/tagged/d3dx) with the *d3dx* tag.
 
-## Contributing
+# Contributing
 
 This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
 
-## Trademarks
+# Trademarks
 
 This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party's policies.
 
