@@ -6,8 +6,7 @@ http://go.microsoft.com/fwlink/?LinkId=271568
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/FX11?style=for-the-badge)
 
-![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1642?label=BUILD%20%28Win32%29&style=for-the-badge)
-![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1671?label=BUILD%20%28CMake%29&style=for-the-badge)
+![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1642?label=BUILD%20%28Win32%29&style=for-the-badge) ![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2025?label=BUILD%20%28VS%202022%29&style=for-the-badge) ![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1671?label=BUILD%20%28CMake%29&style=for-the-badge)
 
 ![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **Effects for Direct3D 11 (FX11)** is a management runtime for authoring HLSL shaders, render state, and runtime variables together in C++.
 
