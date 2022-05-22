@@ -6,8 +6,8 @@
 * Windows 7 Service Pack 1
 
 # For Development
+* Visual Studio 2022
 * Visual Studio 2019
-* Visual Studio 2017
 
 # Related Projects
 
@@ -24,3 +24,6 @@
 [DXUT11](https://github.com/Microsoft/DXUT)
 
 [DirectX SDK Samples](https://github.com/walbourn/directx-sdk-samples)
+
+[DirectX SDK Legacy Samples](https://github.com/walbourn/directx-sdk-legacy-samples)
+
