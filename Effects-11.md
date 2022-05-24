@@ -34,19 +34,19 @@ In your application's solution, right-click on the Solution and use "Add \ Exist
 
 <table>
  <tr>
-  <td>Effects11_2019_Win10</td>
-  <td>Windows desktop applications for Windows 7 or later building with VS 2019 Community, Professional or higher with latest Windows SDK.</td>
+  <td>Effects11_2022_Win10</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2022 Community, Professional or higher with the latest Windows SDK.</td>
  </tr>
 </table>
 
 <table>
  <tr>
-  <td>Effects11_2017_Win10</td>
-  <td>Windows desktop applications for Windows 7 or later building with VS 2017 Community, Professional or higher with the Windows 10 SDK (19041).</td>
+  <td>Effects11_2019_Win10</td>
+  <td>Windows desktop applications for Windows 7 or later building with VS 2019 Community, Professional or higher with latest Windows SDK.</td>
  </tr>
 </table>
 
-> For VS 2017, use of the [15.9 update](https://walbourn.github.io/vs-2017-15-9-update/) or later is recommended.
+> For VS 2019, use of the 16.9 update or later is required.
 
 In your application's project, right-click on the Project and use "References...", then "Add New Reference...", and then check the Effects11 project name and click OK.
 
@@ -57,13 +57,14 @@ See the [Visual C++ Team Blog](https://devblogs.microsoft.com/cppblog/flexible-p
 ## Using NuGet package manager
 Alternatively you can use NuGet to install the Effects 11 package. Use Project / Manage NuGet Packages... then select "Online" and search for "Effects 11".
 
-* Use Id: [fx11_desktop_2017](https://www.nuget.org/packages/fx11_desktop_2017/) for Windows desktop C++ applications building with VS 2017 or VS 2019 Community/Professional or higher.
+* Use Id: [fx11_desktop_2019](https://www.nuget.org/packages/fx11_desktop_2019/) for Windows desktop C++ applications building with VS 2019 or VS 2022 Community/Professional or higher.
 
 You should use the NuGet interface to check for updates if you have an older version installed.
 
 ### Archived
 These NuGet packages are no longer supported.
 
+* [Windows desktop app using VS 2017](https://www.nuget.org/packages/fx11_desktop_2017)
 * [Windows desktop app using VS 2015](https://www.nuget.org/packages/fx11_desktop_2015)
 * [Windows desktop app using VS 2013](https://www.nuget.org/packages/fx11_desktop_2013)
 
