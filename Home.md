@@ -1,10 +1,8 @@
 http://go.microsoft.com/fwlink/?LinkId=271568
 
-[![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/FX11?style=for-the-badge)](https://github.com/microsoft/FX11/releases/latest)
+[![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/FX11?style=for-the-badge)](https://github.com/microsoft/FX11/releases/latest) ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/FX11?style=for-the-badge)
 
-[![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2017?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2017/)
-
-![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/FX11?style=for-the-badge)
+[![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2019?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2019/) [![Nuget VS 2017](https://img.shields.io/nuget/dt/fx11_desktop_2017?label=NuGet%20%28VS%202017%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2017/)
 
 ![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1642?label=BUILD%20%28Win32%29&style=for-the-badge) ![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2025?label=BUILD%20%28VS%202022%29&style=for-the-badge) ![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1671?label=BUILD%20%28CMake%29&style=for-the-badge)
 
@@ -30,6 +28,7 @@ Effects 11 is being provided as a porting aid for older code that makes use of t
 
 # NuGet
 FX11 is also available on NuGet
+* [Windows desktop apps using VS 2019/VS 2022](https://www.nuget.org/packages/fx11_desktop_2019/)
 * [Windows desktop apps using VS 2017/VS 2019](https://www.nuget.org/packages/fx11_desktop_2017/)
 
 # vcpkg C++ Package Manager
