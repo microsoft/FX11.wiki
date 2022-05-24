@@ -29,7 +29,7 @@ Effects 11 is being provided as a porting aid for older code that makes use of t
 # NuGet
 FX11 is also available on NuGet
 * [Windows desktop apps using VS 2019/VS 2022](https://www.nuget.org/packages/fx11_desktop_2019/)
-* [Windows desktop apps using VS 2017/VS 2019](https://www.nuget.org/packages/fx11_desktop_2017/)
+* [Windows desktop apps using VS 2017/VS 2019](https://www.nuget.org/packages/fx11_desktop_2017/) (archived)
 
 # vcpkg C++ Package Manager
 
