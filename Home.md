@@ -4,9 +4,9 @@ http://go.microsoft.com/fwlink/?LinkId=271568
 
 [![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2019?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2019/) [![Nuget VS 2017](https://img.shields.io/nuget/dt/fx11_desktop_2017?label=NuGet%20%28VS%202017%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2017/)
 
-![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1642?label=BUILD%20%28Win32%29&style=for-the-badge) ![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2025?label=BUILD%20%28VS%202022%29&style=for-the-badge)
+![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2215?label=BUILD%20%28Win32%29&style=for-the-badge) ![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2216?label=BUILD%20%28VS%202022%29&style=for-the-badge)
 
-![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/1671?label=BUILD%20%28CMake%29&style=for-the-badge) ![Azure DevOps CMake VS2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2071?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
+![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2217?label=BUILD%20%28CMake%29&style=for-the-badge) ![Azure DevOps CMake VS2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2218?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
 
 
 ![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **Effects for Direct3D 11 (FX11)** is a management runtime for authoring HLSL shaders, render state, and runtime variables together in C++.
