@@ -25,7 +25,5 @@
 
 [DXUT11](https://github.com/Microsoft/DXUT)
 
-[DirectX SDK Samples](https://github.com/walbourn/directx-sdk-samples)
-
-[DirectX SDK Legacy Samples](https://github.com/walbourn/directx-sdk-legacy-samples)
+[DirectX SDK Samples](https://github.com/microsoft/DirectX-SDK-Samples)
 
