@@ -8,8 +8,8 @@
 # For Development
 * Visual Studio 2022
 * Visual Studio 2019
-* clang/LLVM v12 - v15
-* CMake 3.20
+* clang/LLVM v12 - v20
+* CMake 3.21
 
 # Related Projects
 
