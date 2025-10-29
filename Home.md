@@ -4,7 +4,7 @@ http://go.microsoft.com/fwlink/?LinkId=271568
 
 [![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/FX11?style=for-the-badge)](https://github.com/microsoft/FX11/releases/latest) ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/FX11?style=for-the-badge)
 
-[![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2019?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2019/) [![Nuget VS 2017](https://img.shields.io/nuget/dt/fx11_desktop_2017?label=NuGet%20%28VS%202017%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2017/)
+[![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2019?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2019/)
 
 ![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2215?label=BUILD%20%28Win32%29&style=for-the-badge) ![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2216?label=BUILD%20%28VS%202022%29&style=for-the-badge)
 
