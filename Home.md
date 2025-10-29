@@ -1,5 +1,7 @@
 http://go.microsoft.com/fwlink/?LinkId=271568
 
+:warning: *This project is 'archived'. It is still available for use for legacy projects or when using older developer education materials, but use of it for new projects is not recommended.*
+
 [![GitHub Release Date](https://img.shields.io/github/release-date/Microsoft/FX11?style=for-the-badge)](https://github.com/microsoft/FX11/releases/latest) ![GitHub last commit](https://img.shields.io/github/last-commit/Microsoft/FX11?style=for-the-badge)
 
 [![Nuget](https://img.shields.io/nuget/dt/fx11_desktop_2019?label=NuGet%20%28Win32%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2019/) [![Nuget VS 2017](https://img.shields.io/nuget/dt/fx11_desktop_2017?label=NuGet%20%28VS%202017%29&style=for-the-badge)](https://www.nuget.org/packages/fx11_desktop_2017/)
@@ -7,7 +9,6 @@ http://go.microsoft.com/fwlink/?LinkId=271568
 ![Azure DevOps Win32](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2215?label=BUILD%20%28Win32%29&style=for-the-badge) ![Azure DevOps VS 2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2216?label=BUILD%20%28VS%202022%29&style=for-the-badge)
 
 ![Azure DevOps CMake](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2217?label=BUILD%20%28CMake%29&style=for-the-badge) ![Azure DevOps CMake VS2022](https://img.shields.io/azure-devops/build/mscodehub/514a36ae-ffa9-45c7-ad7b-e40d8c3f6ccf/2218?label=BUILD%20%28CMake%20VS%202022%29&style=for-the-badge)
-
 
 ![DirectX Logo](https://github.com/Microsoft/UVAtlas/wiki/Dx_logo.GIF) **Effects for Direct3D 11 (FX11)** is a management runtime for authoring HLSL shaders, render state, and runtime variables together in C++.
 
@@ -18,8 +19,6 @@ See this [blog post](https://walbourn.github.io/effects-for-direct3d-11-update/)
 [[Samples]]
 
 [[Resources]]
-
-*This project is 'archived'. It is still available for use for legacy projects or when using older developer education materials, but use of it for new projects is not recommended.*
 
 # Disclaimer
 
